@@ -10,8 +10,6 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter','Hind Siliguri',sans-serif;background:#f0f4f8;color:#1e293b;min-height:100vh;display:flex}
-
-/* LOGIN */
 #loginScreen{position:fixed;inset:0;background:linear-gradient(135deg,#667eea,#764ba2);z-index:9999;display:flex;align-items:center;justify-content:center}
 .login-box{background:white;border-radius:24px;padding:40px;width:90%;max-width:380px;box-shadow:0 20px 60px rgba(0,0,0,0.2);text-align:center}
 .login-logo{width:70px;height:70px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:28px}
@@ -22,8 +20,6 @@ body{font-family:'Inter','Hind Siliguri',sans-serif;background:#f0f4f8;color:#1e
 .l-btn{width:100%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;border:none;border-radius:10px;padding:13px;font-size:14px;font-weight:700;cursor:pointer;font-family:'Hind Siliguri',sans-serif}
 .l-err{color:#ef4444;font-size:12px;margin-top:8px;min-height:16px}
 .l-loading{color:#94a3b8;font-size:12px;margin-top:6px;display:none}
-
-/* SIDEBAR */
 .sidebar{width:250px;background:white;min-height:100vh;border-right:1px solid #e2e8f0;display:flex;flex-direction:column;position:fixed;left:0;top:0;bottom:0;z-index:100;transition:.3s;overflow-y:auto}
 .sidebar.collapsed{width:60px}
 .sb-header{padding:16px;border-bottom:1px solid #f1f5f9;display:flex;align-items:center;gap:10px}
@@ -40,12 +36,8 @@ body{font-family:'Inter','Hind Siliguri',sans-serif;background:#f0f4f8;color:#1e
 .sb-footer{padding:12px;border-top:1px solid #f1f5f9}
 .sb-admin{display:flex;align-items:center;gap:10px;padding:8px;border-radius:10px;background:#f8faff}
 .sb-av{width:34px;height:34px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:12px;flex-shrink:0}
-
-/* MAIN */
 .main{margin-left:250px;flex:1;min-height:100vh;transition:.3s}
 .main.expanded{margin-left:60px}
-
-/* TOP BAR */
 .topbar{background:white;border-bottom:1px solid #e2e8f0;padding:0 20px;height:58px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:99}
 .tb-left{display:flex;align-items:center;gap:12px}
 .tb-toggle{width:34px;height:34px;background:#f8faff;border:1px solid #e2e8f0;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#667eea;font-size:14px}
@@ -55,21 +47,14 @@ body{font-family:'Inter','Hind Siliguri',sans-serif;background:#f0f4f8;color:#1e
 .tb-btn:hover{border-color:#667eea;color:#667eea}
 .fb-status{font-size:11px;padding:4px 10px;border-radius:20px;font-weight:700}
 .fb-status.connected{background:#dcfce7;color:#16a34a}
-.fb-status.offline{background:#fee2e2;color:#dc2626}
-
-/* CONTENT */
 .content{padding:20px;display:none}
 .content.active{display:block}
-
-/* WELCOME */
 .welcome-bar{background:linear-gradient(135deg,#667eea,#764ba2);border-radius:16px;padding:20px 24px;color:white;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .wb-title{font-size:22px;font-weight:800;margin-bottom:4px}
 .wb-sub{font-size:12px;opacity:.8}
 .wb-btns{display:flex;gap:8px;flex-wrap:wrap}
 .wb-btn{background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.3);color:white;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:12px;font-weight:600;display:flex;align-items:center;gap:6px;transition:.15s;font-family:'Hind Siliguri',sans-serif}
 .wb-btn:hover{background:rgba(255,255,255,0.3)}
-
-/* STAT CARDS */
 .cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:20px}
 .stat-card{background:white;border-radius:14px;padding:16px;border:1px solid #f1f5f9;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
 .stat-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.08)}
@@ -78,40 +63,28 @@ body{font-family:'Inter','Hind Siliguri',sans-serif;background:#f0f4f8;color:#1e
 .sc-value{font-size:24px;font-weight:800;margin-bottom:4px}
 .sc-sub{font-size:11px;color:#94a3b8}
 .sc-trend{position:absolute;top:14px;right:14px;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px}
-.trend-up{background:#dcfce7;color:#16a34a}
 .trend-down{background:#fee2e2;color:#dc2626}
-
-/* SECTION */
 .section{background:white;border-radius:14px;border:1px solid #f1f5f9;margin-bottom:16px;overflow:hidden}
 .section-header{padding:14px 18px;border-bottom:1px solid #f8fafc;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .section-title{font-size:14px;font-weight:700;color:#1e293b;display:flex;align-items:center;gap:8px}
 .section-body{padding:16px}
-
-/* TABLE */
 .data-table{width:100%;border-collapse:collapse}
 .data-table th{padding:10px 12px;text-align:left;font-size:11px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid #f1f5f9}
 .data-table td{padding:12px;border-bottom:1px solid #f8fafc;font-size:13px;vertical-align:middle}
 .data-table tr:last-child td{border-bottom:none}
 .data-table tr:hover td{background:#fafbff}
-
-/* BADGES */
 .badge{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700}
 .badge-green{background:#dcfce7;color:#16a34a}
 .badge-red{background:#fee2e2;color:#dc2626}
 .badge-blue{background:#dbeafe;color:#2563eb}
 .badge-amber{background:#fef3c7;color:#d97706}
-.badge-purple{background:#f3e8ff;color:#7c3aed}
 .badge-gray{background:#f1f5f9;color:#64748b}
-
-/* TOGGLE */
 .toggle{position:relative;width:40px;height:22px;display:inline-block}
 .toggle input{opacity:0;width:0;height:0}
 .toggle-slider{position:absolute;inset:0;background:#e2e8f0;border-radius:22px;cursor:pointer;transition:.3s}
 .toggle-slider:before{content:'';position:absolute;width:16px;height:16px;left:3px;top:3px;background:white;border-radius:50%;transition:.3s;box-shadow:0 1px 3px rgba(0,0,0,0.2)}
 .toggle input:checked+.toggle-slider{background:#667eea}
 .toggle input:checked+.toggle-slider:before{transform:translateX(18px)}
-
-/* BUTTONS */
 .btn{padding:8px 16px;border-radius:8px;border:none;font-weight:600;font-size:12px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s;font-family:'Hind Siliguri',sans-serif}
 .btn-primary{background:linear-gradient(135deg,#667eea,#764ba2);color:white}
 .btn-success{background:#dcfce7;color:#16a34a;border:1px solid #bbf7d0}
@@ -121,22 +94,13 @@ body{font-family:'Inter','Hind Siliguri',sans-serif;background:#f0f4f8;color:#1e
 .btn-ghost{background:#f8faff;color:#64748b;border:1px solid #e2e8f0}
 .btn:hover{opacity:.85;transform:translateY(-1px)}
 .btn-sm{padding:5px 10px;font-size:11px}
-
-/* FORM */
 .form-group{margin-bottom:14px}
 .form-group label{display:block;font-size:12px;font-weight:600;color:#64748b;margin-bottom:5px}
 .form-control{width:100%;border:2px solid #e2e8f0;border-radius:8px;padding:9px 12px;font-size:13px;outline:none;transition:.2s;font-family:'Hind Siliguri',sans-serif;color:#1e293b;background:white}
 .form-control:focus{border-color:#667eea}
 select.form-control{cursor:pointer}
-
-/* GRID */
 .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
-
-/* USER AVATAR */
 .user-av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:12px;flex-shrink:0}
-
-/* MODAL */
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:999;align-items:center;justify-content:center}
 .modal.show{display:flex}
 .modal-box{background:white;border-radius:16px;padding:24px;width:92%;max-width:480px;max-height:90vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,0.15)}
@@ -144,57 +108,39 @@ select.form-control{cursor:pointer}
 .modal-header h3{font-size:15px;font-weight:700}
 .modal-close{width:28px;height:28px;background:#f1f5f9;border-radius:6px;border:none;cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center}
 .modal-footer{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
-
-/* NOTICE */
 .notice-item{background:#f8faff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;margin-bottom:8px;border-left:3px solid #667eea}
 .notice-item.urgent{border-left-color:#ef4444;background:#fff8f8}
 .notice-item.success{border-left-color:#10b981;background:#f0fdf4}
-
-/* SEARCH */
 .search-box{display:flex;align-items:center;gap:8px;background:#f8faff;border:1px solid #e2e8f0;border-radius:8px;padding:7px 12px;width:220px}
 .search-box input{border:none;background:none;outline:none;font-size:13px;flex:1;font-family:'Hind Siliguri',sans-serif}
 .search-box i{color:#94a3b8;font-size:13px}
-
-/* ALERT */
 .alert{padding:10px 14px;border-radius:8px;font-size:12px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
 .alert-warning{background:#fef3c7;border:1px solid #fde68a;color:#92400e}
 .alert-success{background:#dcfce7;border:1px solid #bbf7d0;color:#166534}
 .alert-danger{background:#fee2e2;border:1px solid #fecaca;color:#991b1b}
 .alert-info{background:#dbeafe;border:1px solid #bfdbfe;color:#1e40af}
-
-/* SETTINGS */
 .setting-row{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid #f8fafc}
 .setting-row:last-child{border-bottom:none}
 .setting-info h4{font-size:13px;font-weight:600;margin-bottom:2px}
 .setting-info p{font-size:11px;color:#94a3b8}
-
-/* CHART */
 .chart-wrap{position:relative;height:200px}
-
-/* QUICK ACTIONS */
 .quick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:20px}
 .quick-card{background:white;border:1px solid #f1f5f9;border-radius:12px;padding:14px 10px;text-align:center;cursor:pointer;transition:.2s}
 .quick-card:hover{border-color:#667eea;transform:translateY(-2px);box-shadow:0 4px 12px rgba(102,126,234,0.15)}
 .qc-icon{font-size:22px;margin-bottom:6px}
 .qc-label{font-size:11px;font-weight:600;color:#64748b}
-
-/* EXPIRE ALERT */
 .expire-item{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#fff8f0;border:1px solid #fed7aa;border-radius:8px;margin-bottom:6px}
-
-/* LOADING SPINNER */
 .spinner{display:inline-block;width:16px;height:16px;border:2px solid #e2e8f0;border-top:2px solid #667eea;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:6px}
 @keyframes spin{to{transform:rotate(360deg)}}
-
-/* SUB DAYS COLOR */
 .days-danger{color:#ef4444;font-weight:700}
 .days-warn{color:#f59e0b;font-weight:700}
 .days-ok{color:#16a34a;font-weight:700}
-
+.pass-cell{font-family:monospace;font-size:12px;color:#667eea;background:#f0f4ff;padding:3px 8px;border-radius:6px;cursor:pointer}
 @media(max-width:768px){
 .sidebar{transform:translateX(-100%)}
 .sidebar.mobile-open{transform:translateX(0)}
 .main{margin-left:0!important}
-.grid-2,.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
 .cards-grid{grid-template-columns:repeat(2,1fr)}
 }
 </style>
@@ -229,9 +175,6 @@ select.form-control{cursor:pointer}
     <div class="sb-item active" onclick="showPage('dashboard',this)"><i class="fa-solid fa-chart-pie"></i><span>ড্যাশবোর্ড</span></div>
     <div class="sb-label">ব্যবস্থাপনা</div>
     <div class="sb-item" onclick="showPage('users',this)"><i class="fa-solid fa-users"></i><span>ইউজার ম্যানেজমেন্ট</span><span class="sb-badge" id="userCount">—</span></div>
-    <div class="sb-item" onclick="showPage('subscription',this)"><i class="fa-solid fa-crown"></i><span>সাবস্ক্রিপশন</span></div>
-    <div class="sb-label">ফিন্যান্স</div>
-    <div class="sb-item" onclick="showPage('income',this)"><i class="fa-solid fa-money-bill-trend-up"></i><span>ইনকাম ট্র্যাকার</span></div>
     <div class="sb-label">সিস্টেম</div>
     <div class="sb-item" onclick="showPage('notice',this)"><i class="fa-solid fa-bullhorn"></i><span>নোটিস/ব্রডকাস্ট</span></div>
     <div class="sb-item" onclick="showPage('settings',this)"><i class="fa-solid fa-gear"></i><span>সেটিংস</span></div>
@@ -253,7 +196,7 @@ select.form-control{cursor:pointer}
       <div class="tb-title" id="pageTitle">ড্যাশবোর্ড</div>
     </div>
     <div class="tb-right">
-      <span class="fb-status connected" id="fb-conn-status">🟢 Firebase Live</span>
+      <span class="fb-status connected">🟢 Firebase Live</span>
       <button class="tb-btn" onclick="loadAllUsers()"><i class="fa-solid fa-rotate"></i> Refresh</button>
       <button class="tb-btn" onclick="openModal('addUserModal')"><i class="fa-solid fa-user-plus"></i> নতুন ইউজার</button>
       <button class="tb-btn" onclick="doAdminLogout()"><i class="fa-solid fa-right-from-bracket"></i></button>
@@ -277,38 +220,23 @@ select.form-control{cursor:pointer}
     <div class="cards-grid">
       <div class="stat-card"><div class="sc-icon" style="background:#ede9fe">👥</div><div class="sc-label">মোট মেম্বার</div><div class="sc-value" style="color:#7c3aed" id="stat-total">—</div><div class="sc-sub">Firebase থেকে</div></div>
       <div class="stat-card"><div class="sc-icon" style="background:#dcfce7">✅</div><div class="sc-label">সক্রিয় ইউজার</div><div class="sc-value" style="color:#16a34a" id="stat-active">—</div><div class="sc-sub">Status: true</div></div>
-      <div class="stat-card"><div class="sc-icon" style="background:#fef3c7">👑</div><div class="sc-label">সাবস্ক্রাইবার</div><div class="sc-value" style="color:#d97706" id="stat-sub">—</div><div class="sc-sub">পেইড ইউজার</div></div>
-      <div class="stat-card"><div class="sc-icon" style="background:#fee2e2">⏰</div><div class="sc-label">এক্সপায়ার হবে</div><div class="sc-value" style="color:#dc2626" id="stat-expire">—</div><div class="sc-sub">৭ দিনের মধ্যে</div><span class="sc-trend trend-down" id="expire-trend" style="display:none">সতর্ক!</span></div>
+      <div class="stat-card"><div class="sc-icon" style="background:#fee2e2">🔴</div><div class="sc-label">বন্ধ ইউজার</div><div class="sc-value" style="color:#dc2626" id="stat-blocked">—</div><div class="sc-sub">Status: false</div></div>
       <div class="stat-card"><div class="sc-icon" style="background:#dbeafe">💰</div><div class="sc-label">মোট ইনকাম</div><div class="sc-value" style="color:#2563eb" id="stat-income">—</div><div class="sc-sub">Firestore থেকে</div></div>
-      <div class="stat-card"><div class="sc-icon" style="background:#f0fdf4">🆓</div><div class="sc-label">ফ্রি/ট্রায়াল</div><div class="sc-value" style="color:#10b981" id="stat-free">—</div><div class="sc-sub">Trial ইউজার</div></div>
     </div>
 
     <div class="quick-grid">
       <div class="quick-card" onclick="openModal('addUserModal')"><div class="qc-icon">➕</div><div class="qc-label">ইউজার যোগ</div></div>
-      <div class="quick-card" onclick="showPage('subscription',null)"><div class="qc-icon">👑</div><div class="qc-label">সাবস্ক্রিপশন</div></div>
       <div class="quick-card" onclick="openModal('broadcastModal')"><div class="qc-icon">📢</div><div class="qc-label">ব্রডকাস্ট</div></div>
       <div class="quick-card" onclick="loadAllUsers()"><div class="qc-icon">🔄</div><div class="qc-label">Refresh</div></div>
-      <div class="quick-card" onclick="showPage('income',null)"><div class="qc-icon">💰</div><div class="qc-label">ইনকাম</div></div>
       <div class="quick-card" onclick="showPage('settings',null)"><div class="qc-icon">⚙️</div><div class="qc-label">সেটিংস</div></div>
     </div>
 
-    <div class="grid-2">
-      <div class="section">
-        <div class="section-header"><div class="section-title"><i class="fa-solid fa-chart-line" style="color:#667eea"></i> মাসিক ইনকাম</div></div>
-        <div class="section-body"><div class="chart-wrap"><canvas id="incomeChart"></canvas></div></div>
-      </div>
-      <div class="section">
-        <div class="section-header"><div class="section-title"><i class="fa-solid fa-triangle-exclamation" style="color:#f59e0b"></i> এক্সপায়ার সতর্কতা</div></div>
-        <div class="section-body" id="expireAlertBox"><div style="color:#94a3b8;font-size:12px;text-align:center;padding:20px">⏳ লোড হচ্ছে...</div></div>
-      </div>
-    </div>
-
     <div class="section">
-      <div class="section-header"><div class="section-title"><i class="fa-solid fa-clock-rotate-left" style="color:#667eea"></i> সাম্প্রতিক ইউজার (Firestore)</div></div>
+      <div class="section-header"><div class="section-title"><i class="fa-solid fa-clock-rotate-left" style="color:#667eea"></i> সাম্প্রতিক ইউজার</div></div>
       <div class="section-body" style="padding:0;overflow-x:auto">
         <table class="data-table">
-          <thead><tr><th>নাম</th><th>Email</th><th>Subscription</th><th>শেষ তারিখ</th><th>স্ট্যাটাস</th></tr></thead>
-          <tbody id="recentUsersTbody"><tr><td colspan="5" style="text-align:center;color:#94a3b8;padding:20px">⏳ লোড হচ্ছে...</td></tr></tbody>
+          <thead><tr><th>নাম</th><th>Email</th><th>পাসওয়ার্ড</th><th>স্ট্যাটাস</th></tr></thead>
+          <tbody id="recentUsersTbody"><tr><td colspan="4" style="text-align:center;color:#94a3b8;padding:20px">⏳ লোড হচ্ছে...</td></tr></tbody>
         </table>
       </div>
     </div>
@@ -328,55 +256,8 @@ select.form-control{cursor:pointer}
       </div>
       <div class="section-body" style="padding:0;overflow-x:auto">
         <table class="data-table" id="usersTable">
-          <thead><tr><th>নাম & Email</th><th>যোগ দিয়েছেন</th><th>Subscription</th><th>শেষ তারিখ</th><th>বাকি দিন</th><th>স্ট্যাটাস</th><th>অ্যাকশন</th></tr></thead>
-          <tbody id="usersTbody"><tr><td colspan="7" style="text-align:center;color:#94a3b8;padding:20px"><span class="spinner"></span> Firebase থেকে লোড হচ্ছে...</td></tr></tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-
-  <!-- SUBSCRIPTION PAGE -->
-  <div class="content" id="page-subscription">
-    <div class="grid-2" style="margin-bottom:16px">
-      <div class="section">
-        <div class="section-header"><div class="section-title">💳 Subscription দিন / Renew করুন</div></div>
-        <div class="section-body">
-          <div class="form-group"><label>ইউজার UID বা Email</label><input class="form-control" id="subUserUID" placeholder="UID বা email লিখুন..."></div>
-          <div class="form-group"><label>প্যাকেজ</label>
-            <select class="form-control" id="subPkg">
-              <option value="14">১৪ দিন (ফ্রি ট্রায়াল)</option>
-              <option value="30">১ মাস</option>
-              <option value="90">৩ মাস</option>
-              <option value="180">৬ মাস</option>
-              <option value="365">১ বছর</option>
-            </select>
-          </div>
-          <div class="form-group"><label>পরিমাণ (৳)</label><input class="form-control" type="number" id="subAmount" placeholder="০"></div>
-          <div class="form-group"><label>নোট</label><input class="form-control" id="subNote" placeholder="পেমেন্ট মাধ্যম..."></div>
-          <button class="btn btn-primary" style="width:100%" onclick="activateSub()">👑 Subscription Activate করুন</button>
-        </div>
-      </div>
-      <div class="section">
-        <div class="section-header"><div class="section-title">📋 সকল Subscription</div></div>
-        <div class="section-body" style="padding:0;overflow-x:auto">
-          <table class="data-table">
-            <thead><tr><th>ইউজার</th><th>Sub শেষ</th><th>বাকি</th><th>অ্যাকশন</th></tr></thead>
-            <tbody id="subListTbody"><tr><td colspan="4" style="text-align:center;color:#94a3b8;padding:20px">⏳ লোড হচ্ছে...</td></tr></tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- INCOME PAGE -->
-  <div class="content" id="page-income">
-    <div class="alert alert-info"><i class="fa-solid fa-info-circle"></i> এটি শুধু ইউজারদের পেমেন্ট রেকর্ড। Admin নিজে payment যোগ করলে Firestore এ save হয়।</div>
-    <div class="section">
-      <div class="section-header"><div class="section-title">💰 Payment যোগ করুন</div><button class="btn btn-primary btn-sm" onclick="openModal('addPaymentModal')">➕ Payment যোগ</button></div>
-      <div class="section-body" style="padding:0;overflow-x:auto">
-        <table class="data-table">
-          <thead><tr><th>ইউজার</th><th>প্যাকেজ</th><th>পরিমাণ</th><th>তারিখ</th><th>মাধ্যম</th><th>স্ট্যাটাস</th></tr></thead>
-          <tbody id="paymentsTbody"><tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:20px">⏳ লোড হচ্ছে...</td></tr></tbody>
+          <thead><tr><th>নাম & Email</th><th>যোগ দিয়েছেন</th><th>পাসওয়ার্ড</th><th>স্ট্যাটাস</th><th>অ্যাকশন</th></tr></thead>
+          <tbody id="usersTbody"><tr><td colspan="5" style="text-align:center;color:#94a3b8;padding:20px"><span class="spinner"></span> Firebase থেকে লোড হচ্ছে...</td></tr></tbody>
         </table>
       </div>
     </div>
@@ -386,7 +267,7 @@ select.form-control{cursor:pointer}
   <div class="content" id="page-notice">
     <div class="grid-2">
       <div class="section">
-        <div class="section-header"><div class="section-title">📢 নোটিস পাঠান (Firestore)</div></div>
+        <div class="section-header"><div class="section-title">📢 নোটিস পাঠান</div></div>
         <div class="section-body">
           <div class="form-group"><label>শিরোনাম</label><input class="form-control" id="noticeTitle" placeholder="নোটিসের শিরোনাম..."></div>
           <div class="form-group"><label>ধরন</label>
@@ -410,60 +291,28 @@ select.form-control{cursor:pointer}
 
   <!-- SETTINGS PAGE -->
   <div class="content" id="page-settings">
-    <div class="grid-2">
-      <div class="section">
-        <div class="section-header"><div class="section-title">⚙️ অ্যাপ সেটিংস (Firebase)</div></div>
-        <div class="section-body">
-          <div class="setting-row">
-            <div class="setting-info"><h4>নতুন রেজিস্ট্রেশন</h4><p>নতুন ইউজার sign up করতে পারবে</p></div>
-            <label class="toggle"><input type="checkbox" checked id="regToggle"><span class="toggle-slider"></span></label>
-          </div>
-          <div class="setting-row">
-            <div class="setting-info"><h4>ফ্রি ট্রায়াল (১৪ দিন)</h4><p>নতুন ইউজার auto trial পাবে</p></div>
-            <label class="toggle"><input type="checkbox" checked id="trialToggle"><span class="toggle-slider"></span></label>
-          </div>
-          <div class="setting-row">
-            <div class="setting-info"><h4>Maintenance Mode</h4><p>চালু থাকলে সব ইউজার blocked</p></div>
-            <label class="toggle"><input type="checkbox" id="maintToggle"><span class="toggle-slider"></span></label>
-          </div>
-          <div class="alert alert-info" style="margin-top:12px"><i class="fa-solid fa-info-circle"></i> Firebase Console: <a href="https://console.firebase.google.com" target="_blank" style="color:#2563eb">console.firebase.google.com</a></div>
+    <div class="section" style="max-width:500px">
+      <div class="section-header"><div class="section-title">⚙️ Firebase Info</div></div>
+      <div class="section-body">
+        <div style="background:#f8faff;border:1px solid #e2e8f0;border-radius:10px;padding:14px;font-size:12px">
+          <div style="margin-bottom:8px"><strong>Project ID:</strong> shadhinhisab-95a27</div>
+          <div style="margin-bottom:8px"><strong>Auth Domain:</strong> shadhinhisab-95a27.firebaseapp.com</div>
+          <div style="margin-bottom:8px"><strong>Collection:</strong> users/</div>
+          <div style="color:#16a34a;font-weight:700">🟢 সংযুক্ত</div>
         </div>
-      </div>
-      <div class="section">
-        <div class="section-header"><div class="section-title">🔑 Firebase Info</div></div>
-        <div class="section-body">
-          <div style="background:#f8faff;border:1px solid #e2e8f0;border-radius:10px;padding:14px;font-size:12px">
-            <div style="margin-bottom:8px"><strong>Project ID:</strong> shadhinhisab-95a27</div>
-            <div style="margin-bottom:8px"><strong>Auth Domain:</strong> shadhinhisab-95a27.firebaseapp.com</div>
-            <div style="margin-bottom:8px"><strong>Collection:</strong> users/</div>
-            <div style="margin-bottom:8px"><strong>Sub-collection:</strong> users/{uid}/data/state</div>
-            <div style="color:#16a34a;font-weight:700" id="fb-live-check">🟢 সংযুক্ত</div>
-          </div>
-          <div class="alert alert-warning" style="margin-top:12px"><i class="fa-solid fa-triangle-exclamation"></i> Firestore Rules নিশ্চিত করুন যাতে admin email ছাড়া অন্যরা users collection write করতে না পারে।</div>
-        </div>
+        <div class="alert alert-info" style="margin-top:12px"><i class="fa-solid fa-info-circle"></i> Firebase Console: <a href="https://console.firebase.google.com" target="_blank" style="color:#2563eb">console.firebase.google.com</a></div>
       </div>
     </div>
   </div>
 </div>
 
 <!-- MODALS -->
-<!-- ADD USER -->
 <div class="modal" id="addUserModal">
   <div class="modal-box">
-    <div class="modal-header"><h3>➕ নতুন ইউজার যোগ (Firebase Auth)</h3><button class="modal-close" onclick="closeModal('addUserModal')">✕</button></div>
-    <div class="alert alert-info"><i class="fa-solid fa-info-circle"></i> Firebase Authentication এ account তৈরি হবে এবং Firestore এ profile save হবে।</div>
+    <div class="modal-header"><h3>➕ নতুন ইউজার যোগ</h3><button class="modal-close" onclick="closeModal('addUserModal')">✕</button></div>
     <div class="form-group"><label>পূর্ণ নাম</label><input class="form-control" id="newUserName" placeholder="ইউজারের নাম"></div>
     <div class="form-group"><label>Email</label><input class="form-control" id="newUserEmail" type="email" placeholder="email@example.com"></div>
-    <div class="form-group"><label>Password (কমপক্ষে ৬ অক্ষর)</label><input class="form-control" id="newUserPass" type="password" placeholder="পাসওয়ার্ড"></div>
-    <div class="form-group"><label>প্রাথমিক Subscription</label>
-      <select class="form-control" id="newUserSub">
-        <option value="0">ফ্রি (কোনো Sub নেই)</option>
-        <option value="14">ফ্রি ট্রায়াল ১৪ দিন</option>
-        <option value="30">১ মাস</option>
-        <option value="90">৩ মাস</option>
-        <option value="365">১ বছর</option>
-      </select>
-    </div>
+    <div class="form-group"><label>Password (কমপক্ষে ৬ অক্ষর)</label><input class="form-control" id="newUserPass" type="text" placeholder="পাসওয়ার্ড"></div>
     <div class="modal-footer">
       <button class="btn btn-ghost" onclick="closeModal('addUserModal')">বাতিল</button>
       <button class="btn btn-primary" onclick="addUserFirebase()"><span class="spinner" id="add-user-spinner" style="display:none"></span>✅ ইউজার যোগ করুন</button>
@@ -471,7 +320,6 @@ select.form-control{cursor:pointer}
   </div>
 </div>
 
-<!-- BROADCAST -->
 <div class="modal" id="broadcastModal">
   <div class="modal-box">
     <div class="modal-header"><h3>📢 ব্রডকাস্ট বার্তা</h3><button class="modal-close" onclick="closeModal('broadcastModal')">✕</button></div>
@@ -484,35 +332,15 @@ select.form-control{cursor:pointer}
   </div>
 </div>
 
-<!-- ADD PAYMENT -->
-<div class="modal" id="addPaymentModal">
-  <div class="modal-box">
-    <div class="modal-header"><h3>💰 Payment রেকর্ড যোগ</h3><button class="modal-close" onclick="closeModal('addPaymentModal')">✕</button></div>
-    <div class="form-group"><label>ইউজার UID বা Email</label><input class="form-control" id="pay-uid" placeholder="UID বা email..."></div>
-    <div class="form-group"><label>পরিমাণ (৳)</label><input class="form-control" type="number" id="pay-amount" placeholder="৫০০"></div>
-    <div class="form-group"><label>মাধ্যম</label>
-      <select class="form-control" id="pay-method">
-        <option>bKash</option><option>Nagad</option><option>Rocket</option><option>Bank</option><option>Cash</option>
-      </select>
-    </div>
-    <div class="form-group"><label>নোট</label><input class="form-control" id="pay-note" placeholder="অতিরিক্ত তথ্য..."></div>
-    <div class="modal-footer">
-      <button class="btn btn-ghost" onclick="closeModal('addPaymentModal')">বাতিল</button>
-      <button class="btn btn-primary" onclick="addPaymentRecord()">✅ সেভ করুন</button>
-    </div>
-  </div>
-</div>
-
-<!-- ALERT TOAST -->
 <div id="alertToast" style="position:fixed;bottom:20px;right:20px;background:#1e293b;color:white;padding:12px 20px;border-radius:10px;font-size:13px;font-weight:600;display:none;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,0.2);max-width:300px"></div>
 
-<!-- FIREBASE SDK (type=module) -->
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged,
-         createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+         createUserWithEmailAndPassword, sendPasswordResetEmail
+} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { getFirestore, collection, doc, getDoc, getDocs, setDoc, updateDoc,
-         addDoc, serverTimestamp, query, orderBy, limit, Timestamp
+         addDoc, serverTimestamp, query, orderBy, limit
 } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -524,14 +352,9 @@ const firebaseConfig = {
   appId: "1:428499149123:web:4968218e6e4c1b807b8ff6"
 };
 
-const app   = initializeApp(firebaseConfig);
-const auth  = getAuth(app);
-const db    = getFirestore(app);
-
-// ===== ADMIN UID/EMAIL — আপনার admin email এখানে দিন =====
-const ADMIN_EMAIL = "admin@shadhinhisab.com";
-// Firebase Auth এ এই email দিয়ে একটি account তৈরি করুন।
-// অথবা আপনার নিজের email ব্যবহার করুন।
+const app  = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db   = getFirestore(app);
 
 let allUsers = [];
 
@@ -541,70 +364,61 @@ window.doAdminLogin = async function(){
   const pass  = document.getElementById('l-pass').value;
   if(!email||!pass){ setLoginErr('❌ Email ও Password দিন।'); return; }
   setLoginLoading(true);
-  try {
+  try{
     await signInWithEmailAndPassword(auth, email, pass);
-    // onAuthStateChanged handles rest
-  } catch(e){
+  }catch(e){
     const msgs = {
       'auth/wrong-password':'❌ পাসওয়ার্ড ভুল।',
       'auth/user-not-found':'❌ এই email এ account নেই।',
       'auth/invalid-credential':'❌ Email বা Password ভুল।',
       'auth/invalid-email':'❌ সঠিক email দিন।'
     };
-    setLoginErr(msgs[e.code] || '❌ Login ব্যর্থ: '+e.message);
+    setLoginErr(msgs[e.code]||'❌ Login ব্যর্থ: '+e.message);
     setLoginLoading(false);
   }
 };
 
 window.doAdminLogout = async function(){
-  if(confirm('Logout করবেন?')){
-    await signOut(auth);
-  }
+  if(confirm('Logout করবেন?')) await signOut(auth);
 };
 
 function setLoginErr(msg){ document.getElementById('l-err').textContent=msg; setTimeout(()=>document.getElementById('l-err').textContent='',4000); }
 function setLoginLoading(on){ document.getElementById('l-loading').style.display=on?'block':'none'; }
 
 // ===== AUTH STATE =====
-onAuthStateChanged(auth, async (user) => {
+onAuthStateChanged(auth, async (user)=>{
   if(user){
     setLoginLoading(false);
     document.getElementById('loginScreen').style.display='none';
-    document.getElementById('admin-email-display').textContent = user.email;
+    document.getElementById('admin-email-display').textContent=user.email;
     initDashboard();
-  } else {
+  }else{
     document.getElementById('loginScreen').style.display='flex';
     setLoginLoading(false);
   }
 });
 
-// ===== INIT =====
 function initDashboard(){
-  document.getElementById('todayDate').textContent = new Date().toLocaleDateString('bn-BD',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  document.getElementById('todayDate').textContent=new Date().toLocaleDateString('bn-BD',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
   loadAllUsers();
   loadNotices();
-  initChart();
 }
 
-// ===== LOAD ALL USERS =====
+// ===== LOAD USERS =====
 window.loadAllUsers = async function(){
-  showToast('⏳ Firebase থেকে লোড হচ্ছে...');
-  try {
+  showToast('⏳ লোড হচ্ছে...');
+  try{
     const snap = await getDocs(collection(db,'users'));
     allUsers = [];
-    snap.forEach(d => allUsers.push({ uid: d.id, ...d.data() }));
+    snap.forEach(d=>allUsers.push({uid:d.id,...d.data()}));
     updateStats();
     renderUsersTable(allUsers);
-    renderSubList(allUsers);
     renderRecentUsers(allUsers);
-    renderExpireAlerts(allUsers);
-    renderPayments(allUsers);
-    document.getElementById('userCount').textContent = allUsers.length;
-    document.getElementById('totalUsersInfo').textContent = allUsers.length;
+    document.getElementById('userCount').textContent=allUsers.length;
+    document.getElementById('totalUsersInfo').textContent=allUsers.length;
     showToast('✅ '+allUsers.length+' জন ইউজার লোড হয়েছে!');
-  } catch(e){
+  }catch(e){
     showToast('❌ লোড ব্যর্থ: '+e.message);
-    console.error(e);
   }
 };
 
@@ -612,72 +426,39 @@ window.loadAllUsers = async function(){
 function updateStats(){
   const total   = allUsers.length;
   const active  = allUsers.filter(u=>u.status!==false&&u.status!=='blocked').length;
-  const now     = new Date();
-  const paid    = allUsers.filter(u=>{
-    if(!u.subEnd) return false;
-    const end = u.subEnd.toDate ? u.subEnd.toDate() : new Date(u.subEnd);
-    return end > now && u.sub !== 'trial';
-  }).length;
-  const expireSoon = allUsers.filter(u=>{
-    if(!u.subEnd) return false;
-    const end = u.subEnd.toDate ? u.subEnd.toDate() : new Date(u.subEnd);
-    const diff = (end - now)/(1000*60*60*24);
-    return diff >= 0 && diff <= 7;
-  }).length;
-  const freeUsers = allUsers.filter(u=>!u.subEnd || u.sub==='free' || u.sub==='trial').length;
+  const blocked = allUsers.filter(u=>u.status===false||u.status==='blocked').length;
   const totalIncome = allUsers.reduce((s,u)=>s+(u.totalPaid||0),0);
-
-  document.getElementById('stat-total').textContent = total;
-  document.getElementById('stat-active').textContent = active;
-  document.getElementById('stat-sub').textContent = paid;
-  document.getElementById('stat-expire').textContent = expireSoon;
-  document.getElementById('stat-free').textContent = freeUsers;
-  document.getElementById('stat-income').textContent = '৳'+totalIncome.toLocaleString();
-  if(expireSoon>0) document.getElementById('expire-trend').style.display='inline-block';
+  document.getElementById('stat-total').textContent=total;
+  document.getElementById('stat-active').textContent=active;
+  document.getElementById('stat-blocked').textContent=blocked;
+  document.getElementById('stat-income').textContent='৳'+totalIncome.toLocaleString();
 }
 
-// ===== DAYS LEFT =====
-function daysLeft(subEnd){
-  if(!subEnd) return null;
-  const end = subEnd.toDate ? subEnd.toDate() : new Date(subEnd);
-  return Math.ceil((end - new Date())/(1000*60*60*24));
-}
 function fmtDate(ts){
   if(!ts) return '—';
-  const d = ts.toDate ? ts.toDate() : new Date(ts);
+  const d=ts.toDate?ts.toDate():new Date(ts);
   return d.toLocaleDateString('bn-BD');
 }
-function daysClass(d){ return d<=3?'days-danger':d<=7?'days-warn':'days-ok'; }
-function subBadge(u){
-  const d = daysLeft(u.subEnd);
-  if(u.status===false||u.status==='blocked') return '<span class="badge badge-red">🔴 বন্ধ</span>';
-  if(!u.subEnd||u.sub==='free') return '<span class="badge badge-gray">⭕ ফ্রি</span>';
-  if(d!==null && d<0) return '<span class="badge badge-red">❌ Expired</span>';
-  if(u.sub==='trial') return '<span class="badge badge-blue">🆓 ট্রায়াল</span>';
-  if(d!==null && d<=7) return '<span class="badge badge-amber">⚠️ শেষ হবে</span>';
-  return '<span class="badge badge-green">✅ সক্রিয়</span>';
-}
 
-// ===== RENDER TABLES =====
+// ===== RENDER USERS TABLE =====
 function renderUsersTable(list){
-  const tb = document.getElementById('usersTbody');
-  if(!list.length){ tb.innerHTML='<tr><td colspan="7" style="text-align:center;color:#94a3b8;padding:20px">কোনো ইউজার নেই।</td></tr>'; return; }
-  tb.innerHTML = list.map(u=>{
-    const d = daysLeft(u.subEnd);
-    const dStr = d===null?'—':'<span class="'+daysClass(d)+'">'+d+' দিন</span>';
-    const initials = (u.name||u.email||'?').substring(0,2).toUpperCase();
+  const tb=document.getElementById('usersTbody');
+  if(!list.length){ tb.innerHTML='<tr><td colspan="5" style="text-align:center;color:#94a3b8;padding:20px">কোনো ইউজার নেই।</td></tr>'; return; }
+  tb.innerHTML=list.map(u=>{
+    const initials=(u.name||u.email||'?').substring(0,2).toUpperCase();
+    const passShow=u.password||'—';
     return `<tr>
       <td><div style="display:flex;align-items:center;gap:8px">
         <div class="user-av" style="width:30px;height:30px;font-size:10px">${initials}</div>
-        <div><div style="font-weight:700;font-size:13px">${u.name||'—'}</div><div style="font-size:11px;color:#94a3b8">${u.email||'—'}</div><div style="font-size:10px;color:#c4b5fd">${u.uid.substring(0,10)}...</div></div>
+        <div><div style="font-weight:700;font-size:13px">${u.name||'—'}</div>
+        <div style="font-size:11px;color:#94a3b8">${u.email||'—'}</div>
+        <div style="font-size:10px;color:#c4b5fd">${u.uid.substring(0,10)}...</div></div>
       </div></td>
       <td style="font-size:12px;color:#94a3b8">${fmtDate(u.joined)}</td>
-      <td>${subBadge(u)}</td>
-      <td style="font-size:12px">${fmtDate(u.subEnd)}</td>
-      <td>${dStr}</td>
+      <td><span class="pass-cell" onclick="copyPass('${passShow}')" title="Click to copy">${passShow}</span></td>
       <td><label class="toggle"><input type="checkbox" ${u.status!==false?'checked':''} onchange="toggleUserStatus('${u.uid}',this.checked)"><span class="toggle-slider"></span></label></td>
       <td style="white-space:nowrap">
-        <button class="btn btn-warning btn-sm" style="margin-right:4px" onclick="quickRenew('${u.uid}','${u.name||u.email}')">👑 Sub</button>
+        <button class="btn btn-info btn-sm" style="margin-right:4px" onclick="resetUserPass('${u.email}')">🔑 Reset</button>
         <button class="btn btn-danger btn-sm" onclick="deleteUserRecord('${u.uid}','${u.name||u.email}')">🗑️</button>
       </td>
     </tr>`;
@@ -685,236 +466,131 @@ function renderUsersTable(list){
 }
 
 function renderRecentUsers(list){
-  const sorted = [...list].sort((a,b)=>{
-    const ta = a.joined?.toDate?a.joined.toDate():new Date(a.joined||0);
-    const tb2 = b.joined?.toDate?b.joined.toDate():new Date(b.joined||0);
+  const sorted=[...list].sort((a,b)=>{
+    const ta=a.joined?.toDate?a.joined.toDate():new Date(a.joined||0);
+    const tb2=b.joined?.toDate?b.joined.toDate():new Date(b.joined||0);
     return tb2-ta;
   }).slice(0,5);
-  const tb = document.getElementById('recentUsersTbody');
-  tb.innerHTML = sorted.map(u=>`<tr>
+  const tb=document.getElementById('recentUsersTbody');
+  tb.innerHTML=sorted.map(u=>`<tr>
     <td><div style="font-weight:600">${u.name||'—'}</div></td>
     <td style="font-size:12px;color:#94a3b8">${u.email||'—'}</td>
-    <td>${subBadge(u)}</td>
-    <td style="font-size:12px">${fmtDate(u.subEnd)}</td>
+    <td><span class="pass-cell" onclick="copyPass('${u.password||'—'}')" title="Click to copy">${u.password||'—'}</span></td>
     <td><span class="${u.status!==false?'badge badge-green':'badge badge-red'}">${u.status!==false?'🟢 চালু':'🔴 বন্ধ'}</span></td>
   </tr>`).join('');
 }
 
-function renderExpireAlerts(list){
-  const expiring = list.filter(u=>{
-    const d = daysLeft(u.subEnd);
-    return d!==null && d>=0 && d<=7;
-  }).sort((a,b)=>daysLeft(a.subEnd)-daysLeft(b.subEnd));
-  const box = document.getElementById('expireAlertBox');
-  if(!expiring.length){ box.innerHTML='<div style="color:#94a3b8;font-size:12px;text-align:center;padding:20px">✅ কেউ expire হচ্ছে না।</div>'; return; }
-  box.innerHTML = expiring.map(u=>`
-    <div class="expire-item">
-      <div><div style="font-weight:700;font-size:13px">${u.name||u.email}</div><div style="font-size:11px;color:#94a3b8">${daysLeft(u.subEnd)} দিন বাকি</div></div>
-      <button class="btn btn-warning btn-sm" onclick="quickRenew('${u.uid}','${u.name||u.email}')">🔄 Renew</button>
-    </div>`).join('') +
-    '<div class="alert alert-warning" style="margin-top:10px"><i class="fa-solid fa-bell"></i> '+expiring.length+' জনের subscription শীঘ্রই শেষ হবে!</div>';
-}
-
-function renderSubList(list){
-  const tb = document.getElementById('subListTbody');
-  const withSub = list.filter(u=>u.subEnd).sort((a,b)=>{
-    return (daysLeft(a.subEnd)||999)-(daysLeft(b.subEnd)||999);
-  });
-  if(!withSub.length){ tb.innerHTML='<tr><td colspan="4" style="text-align:center;color:#94a3b8;padding:20px">কোনো subscription নেই।</td></tr>'; return; }
-  tb.innerHTML = withSub.map(u=>{
-    const d = daysLeft(u.subEnd);
-    return `<tr>
-      <td><div style="font-weight:600;font-size:13px">${u.name||'—'}</div><div style="font-size:11px;color:#94a3b8">${u.email||'—'}</div></td>
-      <td style="font-size:12px">${fmtDate(u.subEnd)}</td>
-      <td>${d===null?'—':'<span class="'+daysClass(Math.max(0,d))+'">'+d+' দিন</span>'}</td>
-      <td><button class="btn btn-warning btn-sm" onclick="quickRenew('${u.uid}','${u.name||u.email}')">🔄 Renew</button></td>
-    </tr>`;
-  }).join('');
-}
-
-function renderPayments(list){
-  const tb = document.getElementById('paymentsTbody');
-  const paid = list.filter(u=>u.totalPaid>0||u.payments);
-  if(!paid.length){ tb.innerHTML='<tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:20px">কোনো payment রেকর্ড নেই।</td></tr>'; return; }
-  tb.innerHTML = paid.map(u=>`<tr>
-    <td><div style="font-weight:600">${u.name||'—'}</div><div style="font-size:11px;color:#94a3b8">${u.email}</div></td>
-    <td style="font-size:12px">${u.sub||'—'}</td>
-    <td style="color:#16a34a;font-weight:700">৳${(u.totalPaid||0).toLocaleString()}</td>
-    <td style="font-size:12px">${fmtDate(u.lastPayment)}</td>
-    <td style="font-size:12px">${u.payMethod||'—'}</td>
-    <td><span class="badge badge-green">✅ পেইড</span></td>
-  </tr>`).join('');
-}
+// ===== COPY PASSWORD =====
+window.copyPass = function(pass){
+  if(pass==='—') return;
+  navigator.clipboard.writeText(pass).then(()=>showToast('✅ পাসওয়ার্ড কপি হয়েছে!')).catch(()=>showToast('পাসওয়ার্ড: '+pass));
+};
 
 // ===== SEARCH =====
 window.searchUsers = function(q){
-  if(!q) { renderUsersTable(allUsers); return; }
-  q = q.toLowerCase();
-  renderUsersTable(allUsers.filter(u=>
-    (u.name||'').toLowerCase().includes(q) ||
-    (u.email||'').toLowerCase().includes(q) ||
-    u.uid.includes(q)
-  ));
+  if(!q){ renderUsersTable(allUsers); return; }
+  q=q.toLowerCase();
+  renderUsersTable(allUsers.filter(u=>(u.name||'').toLowerCase().includes(q)||(u.email||'').toLowerCase().includes(q)||u.uid.includes(q)));
 };
 
-// ===== TOGGLE USER STATUS =====
+// ===== TOGGLE STATUS =====
 window.toggleUserStatus = async function(uid, active){
-  try {
-    await updateDoc(doc(db,'users',uid), { status: active });
-    showToast(active ? '✅ ইউজার সক্রিয় করা হয়েছে' : '🔴 ইউজার বন্ধ করা হয়েছে');
-    const u = allUsers.find(x=>x.uid===uid);
-    if(u) u.status = active;
+  try{
+    await updateDoc(doc(db,'users',uid),{status:active});
+    showToast(active?'✅ ইউজার সক্রিয়':'🔴 ইউজার বন্ধ');
+    const u=allUsers.find(x=>x.uid===uid);
+    if(u) u.status=active;
     updateStats();
-  } catch(e){ showToast('❌ Error: '+e.message); }
+  }catch(e){ showToast('❌ Error: '+e.message); }
 };
 
-// ===== ACTIVATE SUBSCRIPTION =====
-window.activateSub = async function(){
-  const uidOrEmail = document.getElementById('subUserUID').value.trim();
-  const days = parseInt(document.getElementById('subPkg').value);
-  const amount = parseFloat(document.getElementById('subAmount').value)||0;
-  const note = document.getElementById('subNote').value;
-  if(!uidOrEmail) { showToast('❌ UID বা Email দিন।'); return; }
-  // Find user
-  let user = allUsers.find(u=>u.uid===uidOrEmail||u.email===uidOrEmail);
-  if(!user) { showToast('❌ ইউজার খুঁজে পাওয়া যায়নি।'); return; }
-  const subEnd = new Date();
-  subEnd.setDate(subEnd.getDate()+days);
-  try {
-    await updateDoc(doc(db,'users',user.uid), {
-      sub: days<=14?'trial':days<=30?'1m':days<=90?'3m':days<=180?'6m':'1y',
-      subEnd: subEnd,
-      status: true,
-      totalPaid: (user.totalPaid||0)+amount,
-      lastPayment: serverTimestamp(),
-      payNote: note
-    });
-    showToast('✅ Subscription activate! '+days+' দিন → '+user.name);
-    await loadAllUsers();
-  } catch(e){ showToast('❌ Error: '+e.message); }
+// ===== PASSWORD RESET EMAIL =====
+window.resetUserPass = async function(email){
+  if(!email||email==='—'){ showToast('❌ Email নেই।'); return; }
+  if(!confirm(email+' এর জন্য Password Reset Email পাঠাবেন?')) return;
+  try{
+    await sendPasswordResetEmail(auth, email);
+    showToast('✅ Reset Email পাঠানো হয়েছে: '+email);
+  }catch(e){
+    showToast('❌ Error: '+e.message);
+  }
 };
 
-// ===== QUICK RENEW =====
-window.quickRenew = function(uid, name){
-  document.getElementById('subUserUID').value = uid;
-  showPage('subscription', null);
-  showToast('👑 '+name+' এর জন্য subscription দিন।');
-};
-
-// ===== ADD USER (Firebase Auth + Firestore) =====
+// ===== ADD USER =====
 window.addUserFirebase = async function(){
   const name  = document.getElementById('newUserName').value.trim();
   const email = document.getElementById('newUserEmail').value.trim();
-  const pass  = document.getElementById('newUserPass').value;
-  const days  = parseInt(document.getElementById('newUserSub').value);
-  if(!name||!email||pass.length<6){ showToast('❌ সব তথ্য সঠিকভাবে দিন।'); return; }
+  const pass  = document.getElementById('newUserPass').value.trim();
+  if(!name||!email||pass.length<6){ showToast('❌ সব তথ্য সঠিকভাবে দিন। পাসওয়ার্ড কমপক্ষে ৬ অক্ষর।'); return; }
   document.getElementById('add-user-spinner').style.display='inline-block';
-  try {
-    // Create Auth account
+  try{
     const cred = await createUserWithEmailAndPassword(auth, email, pass);
-    const subEnd = days>0 ? new Date(Date.now()+days*24*60*60*1000) : null;
-    // Save Firestore profile
     await setDoc(doc(db,'users',cred.user.uid),{
-      name, email, uid: cred.user.uid,
+      name, email,
+      password: pass,
+      uid: cred.user.uid,
       joined: serverTimestamp(),
       status: true,
-      sub: days===0?'free':days<=14?'trial':days<=30?'1m':'active',
-      subEnd: subEnd,
       totalPaid: 0
     });
     closeModal('addUserModal');
     showToast('✅ ইউজার যোগ হয়েছে: '+name);
     await loadAllUsers();
-  } catch(e){
-    const msgs = {'auth/email-already-in-use':'❌ এই email আগেই আছে।'};
+  }catch(e){
+    const msgs={'auth/email-already-in-use':'❌ এই email আগেই আছে।'};
     showToast(msgs[e.code]||'❌ Error: '+e.message);
   }
   document.getElementById('add-user-spinner').style.display='none';
 };
 
-// ===== DELETE USER RECORD (Firestore only — not Auth) =====
+// ===== DELETE USER =====
 window.deleteUserRecord = async function(uid, name){
-  if(!confirm(name+' এর Firestore রেকর্ড মুছবেন?\n(Firebase Auth account থাকবে, শুধু Firestore profile মুছবে)')) return;
-  try {
-    // We update status to blocked (full delete needs Admin SDK)
-    await updateDoc(doc(db,'users',uid),{ status: false, deleted: true });
-    showToast('🗑️ '+name+' এর রেকর্ড নিষ্ক্রিয় করা হয়েছে।');
+  if(!confirm(name+' কে বন্ধ করবেন?')) return;
+  try{
+    await updateDoc(doc(db,'users',uid),{status:false,deleted:true});
+    showToast('🗑️ '+name+' নিষ্ক্রিয় করা হয়েছে।');
     await loadAllUsers();
-  } catch(e){ showToast('❌ Error: '+e.message); }
-};
-
-// ===== ADD PAYMENT =====
-window.addPaymentRecord = async function(){
-  const uidOrEmail = document.getElementById('pay-uid').value.trim();
-  const amount = parseFloat(document.getElementById('pay-amount').value)||0;
-  const method = document.getElementById('pay-method').value;
-  const note   = document.getElementById('pay-note').value;
-  if(!uidOrEmail||!amount){ showToast('❌ UID/Email ও পরিমাণ দিন।'); return; }
-  const user = allUsers.find(u=>u.uid===uidOrEmail||u.email===uidOrEmail);
-  if(!user){ showToast('❌ ইউজার খুঁজে পাওয়া যায়নি।'); return; }
-  try {
-    await updateDoc(doc(db,'users',user.uid),{
-      totalPaid: (user.totalPaid||0)+amount,
-      lastPayment: serverTimestamp(),
-      payMethod: method,
-      payNote: note
-    });
-    // Also save to payments sub-collection
-    await addDoc(collection(db,'users',user.uid,'payments'),{
-      amount, method, note, date: serverTimestamp()
-    });
-    closeModal('addPaymentModal');
-    showToast('✅ Payment রেকর্ড সেভ হয়েছে: ৳'+amount);
-    await loadAllUsers();
-  } catch(e){ showToast('❌ Error: '+e.message); }
+  }catch(e){ showToast('❌ Error: '+e.message); }
 };
 
 // ===== NOTICE =====
 window.sendNotice = async function(){
-  const title = document.getElementById('noticeTitle').value.trim();
-  const msg   = document.getElementById('noticeMsg').value.trim();
-  const type  = document.getElementById('noticeType').value;
+  const title=document.getElementById('noticeTitle').value.trim();
+  const msg=document.getElementById('noticeMsg').value.trim();
+  const type=document.getElementById('noticeType').value;
   if(!title||!msg){ showToast('❌ শিরোনাম ও বার্তা দিন।'); return; }
-  try {
-    await addDoc(collection(db,'notices'),{
-      title, message: msg, type,
-      sentAt: serverTimestamp(),
-      sentBy: auth.currentUser?.email||'admin'
-    });
+  try{
+    await addDoc(collection(db,'notices'),{title,message:msg,type,sentAt:serverTimestamp(),sentBy:auth.currentUser?.email||'admin'});
     document.getElementById('noticeTitle').value='';
     document.getElementById('noticeMsg').value='';
-    showToast('📢 নোটিস Firestore এ save হয়েছে!');
+    showToast('📢 নোটিস পাঠানো হয়েছে!');
     loadNotices();
-  } catch(e){ showToast('❌ Error: '+e.message); }
+  }catch(e){ showToast('❌ Error: '+e.message); }
 };
 
 window.sendBroadcast = async function(){
-  const title = document.getElementById('bc-title').value.trim();
-  const msg   = document.getElementById('bc-msg').value.trim();
+  const title=document.getElementById('bc-title').value.trim();
+  const msg=document.getElementById('bc-msg').value.trim();
   if(!title||!msg){ showToast('❌ শিরোনাম ও বার্তা দিন।'); return; }
-  try {
-    await addDoc(collection(db,'notices'),{
-      title, message: msg, type: 'broadcast',
-      sentAt: serverTimestamp(),
-      sentBy: auth.currentUser?.email||'admin'
-    });
+  try{
+    await addDoc(collection(db,'notices'),{title,message:msg,type:'broadcast',sentAt:serverTimestamp(),sentBy:auth.currentUser?.email||'admin'});
     closeModal('broadcastModal');
     showToast('📢 ব্রডকাস্ট পাঠানো হয়েছে!');
     loadNotices();
-  } catch(e){ showToast('❌ Error: '+e.message); }
+  }catch(e){ showToast('❌ Error: '+e.message); }
 };
 
 window.loadNotices = async function(){
-  const box = document.getElementById('noticeListBox');
-  try {
-    const q2 = query(collection(db,'notices'), orderBy('sentAt','desc'), limit(10));
-    const snap = await getDocs(q2);
-    const notices = [];
+  const box=document.getElementById('noticeListBox');
+  try{
+    const q2=query(collection(db,'notices'),orderBy('sentAt','desc'),limit(10));
+    const snap=await getDocs(q2);
+    const notices=[];
     snap.forEach(d=>notices.push({id:d.id,...d.data()}));
     if(!notices.length){ box.innerHTML='<div style="color:#94a3b8;font-size:12px;text-align:center;padding:20px">কোনো নোটিস নেই।</div>'; return; }
-    const typeColors = {info:'#667eea',warning:'#ef4444',success:'#16a34a',maintenance:'#f59e0b',broadcast:'#7c3aed'};
-    const typeLabels = {info:'📢 সাধারণ',warning:'⚠️ সতর্কতা',success:'✅ সুখবর',maintenance:'🔧 রক্ষণাবেক্ষণ',broadcast:'📣 ব্রডকাস্ট'};
-    box.innerHTML = notices.map(n=>`
+    const typeColors={info:'#667eea',warning:'#ef4444',success:'#16a34a',maintenance:'#f59e0b',broadcast:'#7c3aed'};
+    const typeLabels={info:'📢 সাধারণ',warning:'⚠️ সতর্কতা',success:'✅ সুখবর',maintenance:'🔧 রক্ষণাবেক্ষণ',broadcast:'📣 ব্রডকাস্ট'};
+    box.innerHTML=notices.map(n=>`
       <div class="notice-item ${n.type==='warning'?'urgent':n.type==='success'?'success':''}">
         <div style="display:flex;justify-content:space-between;margin-bottom:5px">
           <span style="font-size:11px;font-weight:700;color:${typeColors[n.type]||'#667eea'}">${typeLabels[n.type]||n.type}</span>
@@ -923,57 +599,41 @@ window.loadNotices = async function(){
         <div style="font-size:13px;font-weight:600;margin-bottom:3px">${n.title}</div>
         <div style="font-size:12px;color:#64748b">${n.message}</div>
       </div>`).join('');
-  } catch(e){ box.innerHTML='<div style="color:#ef4444;font-size:12px;padding:10px">❌ লোড ব্যর্থ: '+e.message+'</div>'; }
+  }catch(e){ box.innerHTML='<div style="color:#ef4444;font-size:12px;padding:10px">❌ লোড ব্যর্থ: '+e.message+'</div>'; }
 };
 
-// ===== CHART =====
-function initChart(){
-  const ctx = document.getElementById('incomeChart');
-  if(!ctx) return;
-  new Chart(ctx,{
-    type:'bar',
-    data:{
-      labels:['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন'],
-      datasets:[{label:'ইনকাম (৳)',data:[600,800,700,1000,900,1200],backgroundColor:'rgba(102,126,234,0.7)',borderRadius:6}]
-    },
-    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{font:{size:10}},grid:{display:false}},y:{ticks:{font:{size:10}},grid:{color:'rgba(0,0,0,0.04)'}}}}
-  });
-}
-
 // ===== MODAL =====
-window.openModal  = id => document.getElementById(id).classList.add('show');
-window.closeModal = id => document.getElementById(id).classList.remove('show');
+window.openModal  = id=>document.getElementById(id).classList.add('show');
+window.closeModal = id=>document.getElementById(id).classList.remove('show');
 document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',function(e){if(e.target===this)this.classList.remove('show');}));
 
 // ===== PAGE NAV =====
 window.showPage = function(id, el){
   document.querySelectorAll('.content').forEach(c=>c.classList.remove('active'));
-  const pg = document.getElementById('page-'+id);
+  const pg=document.getElementById('page-'+id);
   if(pg) pg.classList.add('active');
   document.querySelectorAll('.sb-item').forEach(i=>i.classList.remove('active'));
   if(el) el.classList.add('active');
-  const titles={dashboard:'ড্যাশবোর্ড',users:'ইউজার ম্যানেজমেন্ট',subscription:'সাবস্ক্রিপশন',income:'ইনকাম ট্র্যাকার',notice:'নোটিস',settings:'সেটিংস'};
-  document.getElementById('pageTitle').textContent = titles[id]||id;
+  const titles={dashboard:'ড্যাশবোর্ড',users:'ইউজার ম্যানেজমেন্ট',notice:'নোটিস',settings:'সেটিংস'};
+  document.getElementById('pageTitle').textContent=titles[id]||id;
 };
 
 // ===== SIDEBAR =====
 window.toggleSidebar = function(){
-  const sb=document.getElementById('sidebar'), mn=document.getElementById('main');
-  sb.classList.toggle('collapsed'); mn.classList.toggle('expanded');
+  const sb=document.getElementById('sidebar'),mn=document.getElementById('main');
+  sb.classList.toggle('collapsed');mn.classList.toggle('expanded');
 };
 
 // ===== TOAST =====
 window.showToast = function(msg){
-  const t = document.getElementById('alertToast');
-  t.textContent=msg; t.style.display='block';
+  const t=document.getElementById('alertToast');
+  t.textContent=msg;t.style.display='block';
   setTimeout(()=>t.style.display='none',3500);
 };
 
-// Auto-load on page load if already auth
 window.onload = function(){
-  document.getElementById('todayDate').textContent = new Date().toLocaleDateString('bn-BD',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  document.getElementById('todayDate').textContent=new Date().toLocaleDateString('bn-BD',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
 };
-
 </script>
 </body>
 </html>
