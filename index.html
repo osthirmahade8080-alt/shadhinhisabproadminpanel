@@ -386,8 +386,16 @@ function setLoginErr(msg){ document.getElementById('l-err').textContent=msg; set
 function setLoginLoading(on){ document.getElementById('l-loading').style.display=on?'block':'none'; }
 
 // ===== AUTH STATE =====
+const ADMIN_EMAILS = ['admin@shadhinhisab.com']; // আপনার admin email
+
 onAuthStateChanged(auth, async (user)=>{
   if(user){
+    if(!ADMIN_EMAILS.includes(user.email)){
+      await signOut(auth);
+      setLoginErr('❌ আপনি Admin নন!');
+      setLoginLoading(false);
+      return;
+    }
     setLoginLoading(false);
     document.getElementById('loginScreen').style.display='none';
     document.getElementById('admin-email-display').textContent=user.email;
@@ -636,4 +644,4 @@ window.onload = function(){
 };
 </script>
 </body>
-</html>
+</html>)
